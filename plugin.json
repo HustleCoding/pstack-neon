@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pstack-neon",
+  "displayName": "pstack Neon",
+  "version": "0.1.0",
+  "description": "Rigorous, research-first engineering workflows, playbooks, and principles adapted for Gemini 4 Neon (fork of Lauren Tan's pstack v0.15.51).",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "/poteto-mode inspect this repo and fix the highest-impact bug with proof",
+    "/poteto-help how do I get started with pstack-neon?",
+    "/setup-pstack configure my Neon workflow rule and verification skills"
+  ],
+  "author": {
+    "name": "HustleCoding",
+    "url": "https://github.com/HustleCoding"
+  },
+  "homepage": "https://github.com/HustleCoding/pstack-neon",
+  "repository": "https://github.com/HustleCoding/pstack-neon",
+  "license": "MIT",
+  "keywords": [
+    "pstack",
+    "poteto-mode",
+    "neon",
+    "workflow",
+    "principles",
+    "subagents",
+    "verification",
+    "unslop"
+  ]
+}
